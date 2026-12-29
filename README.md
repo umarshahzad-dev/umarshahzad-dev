@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there 
 
 <!--
 **umarshahzad-dev/umarshahzad-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
